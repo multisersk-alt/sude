@@ -1,0 +1,17 @@
+KASARI CHALAUNE
+1. index.html kholnuhos: customer le dekhne shop.
+2. admin.html kholnuhos: name, logo, sections, products, combos, offers badalne thau.
+   Duitai file eutai browser (Chrome wa Edge) ma kholnuhos.
+3. Admin ma gareko change tyahi browser ma matra save huncha.
+   Sabai lai dekhauna: Publish and backup > Download store-data.js
+   > tyo file "data" folder ma purano file ko thau ma rakhnuhos.
+4. Photo dherai cha bhane "images" folder banayera tyaha rakhnuhos, ani
+   admin ma images/photo.jpg jasto path lekhnuhos.
+
+KUN FILE KE HO
+data/store-data.js  sections, products, combos, offers, settings
+js/store.js         price, offer ra cart ko hisab
+js/shop.js          shop ko pages
+js/admin.js         admin panel
+css/style.css       design
+css/admin.css       admin ko design

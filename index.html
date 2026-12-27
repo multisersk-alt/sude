@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kasude</title>
+<meta name="description" content="Kasude shop: products, combo packs and offers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Rozha+One&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" id="skip">Skip to content</a>
+<p class="notice" id="notice"></p>
+<header class="top">
+  <a class="logo" href="#/" data-logo></a>
+  <form class="search" id="searchForm" role="search">
+    <input id="search" type="search" placeholder="Search products and combos" aria-label="Search products and combos" autocomplete="off">
+  </form>
+  <a class="tool" href="#/saved">Saved <span id="savedCount">0</span></a>
+  <button class="tool solid" id="cartBtn" type="button">Cart <span id="cartCount">0</span></button>
+  <button class="tool menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main"></nav>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer class="foot" id="foot"></footer>
+<dialog id="cart" aria-label="Your cart"></dialog>
+<div id="toast" role="status" popover="manual"></div>
+<script src="data/store-data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>
